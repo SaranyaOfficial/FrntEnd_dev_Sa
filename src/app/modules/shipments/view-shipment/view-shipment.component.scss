@@ -1,0 +1,33 @@
+.theight {
+  position: relative;
+  height: 168px;
+  overflow: hidden;
+}
+
+.mat-paginator {
+  transform: none;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+/* Make all sort icons black */
+th .fa-sort {
+  color: #000 !important;
+  opacity: 1 !important;
+  font-size: 14px; /* optional: same size as your screenshot */
+}
+
+/* Also ensure hover does NOT change color */
+th .fa-sort:hover {
+  color: #000 !important;
+}
+
+.dataSearch ::ng-deep .mat-form-field-infix {
+  width: 164px;
+
+  @media screen and (max-width: 1366px) {
+    width: 169px;
+  }
+}
